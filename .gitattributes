@@ -1,2 +1,2 @@
-android/build/** linguist-generated=true
-web/** linguist-vendored
+android/build/reports/problems/*.html linguist-generated=true
+web/*.html linguist-vendored
